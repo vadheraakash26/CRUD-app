@@ -54,6 +54,9 @@ This project was created to practice PHP, MySQL database connectivity, and CRUD 
 Aakash Vadher
 
 GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
+🤝 Connect With Me
+
+-LinkedIn: "Aakash Vadher" (https://www.linkedin.com/in/aakash-vadher-a68630379/)
 
 ---
 
